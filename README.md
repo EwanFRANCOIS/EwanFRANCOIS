@@ -92,4 +92,6 @@
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
 </div>
 
-<img width="498" height="427" alt="tako-takover-ninomae-inanis-ezgif com-remove-background(1)" src="https://github.com/user-attachments/assets/307c596f-d04e-450a-bc64-de9c43aa52e4" />
+<div alt="center">
+  <img width="498" height="427" alt="tako-takover-ninomae-inanis-ezgif com-remove-background(1)" src="https://github.com/user-attachments/assets/307c596f-d04e-450a-bc64-de9c43aa52e4" />
+</div>
