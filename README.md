@@ -24,7 +24,9 @@
 - Love u twin <3
 - (don't hesitate to add me on discord : korenova0 ^^)
 
-<img width="600" height="600" alt="rd4w1smgxk781" src="https://github.com/user-attachments/assets/69f564b8-79b4-496f-a70d-94028d3bc8f6" />
+<div align="center">
+  <img width="600" height="600" alt="rd4w1smgxk781" src="https://github.com/user-attachments/assets/69f564b8-79b4-496f-a70d-94028d3bc8f6" />
+</div>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
